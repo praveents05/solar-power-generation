@@ -1,0 +1,59 @@
+AI-Based Solar Power Generation Prediction
+
+Exploratory Data Analysis Report
+============================================================
+Dataset Shape : (2731946, 19)
+
+Columns
+CampusKey
+SiteKey
+Timestamp
+SolarGeneration
+ApparentTemperature
+AirTemperature
+DewPointTemperature
+RelativeHumidity
+WindSpeed
+WindDirection
+Year
+Month
+Day
+Hour
+Minute
+DayOfWeek
+Week
+Quarter
+IsWeekend
+
+Missing Values
+CampusKey              0
+SiteKey                0
+Timestamp              0
+SolarGeneration        0
+ApparentTemperature    0
+AirTemperature         0
+DewPointTemperature    0
+RelativeHumidity       0
+WindSpeed              0
+WindDirection          0
+Year                   0
+Month                  0
+Day                    0
+Hour                   0
+Minute                 0
+DayOfWeek              0
+Week                   0
+Quarter                0
+IsWeekend              0
+dtype: int64
+
+Summary Statistics
+          CampusKey       SiteKey                   Timestamp  SolarGeneration  ApparentTemperature  AirTemperature  DewPointTemperature  RelativeHumidity     WindSpeed  WindDirection          Year         Month           Day          Hour        Minute          Week       Quarter     IsWeekend
+count  2.731946e+06  2.731946e+06                     2731946     2.731946e+06         2.731946e+06    2.731946e+06         2.731946e+06      2.731946e+06  2.731946e+06   2.731946e+06  2.731946e+06  2.731946e+06  2.731946e+06  2.731946e+06  2.731946e+06  2.731946e+06  2.731946e+06  2.731946e+06
+mean   1.706099e+00  2.169464e+01  2021-05-05 00:27:30.469226     3.039267e+00         1.349674e+01    1.546067e+01         9.421564e+00      7.177604e+01  9.337887e+00   1.554505e+02  2.020857e+03  6.317637e+00  1.565990e+01  1.147417e+01  2.250086e+01  2.589298e+01  2.442538e+00  2.819254e-01
+min    1.000000e+00  1.000000e+00         2020-01-01 00:15:00     0.000000e+00        -6.633333e+00   -2.706667e+00        -1.147333e+01      3.066667e+00  0.000000e+00   0.000000e+00  2.020000e+03  1.000000e+00  1.000000e+00  0.000000e+00  0.000000e+00  1.000000e+00  1.000000e+00  0.000000e+00
+25%    1.000000e+00  1.100000e+01         2020-11-14 17:30:00     0.000000e+00         8.500000e+00    1.091333e+01         6.520000e+00      5.500000e+01  5.160000e+00   7.477778e+01  2.020000e+03  3.000000e+00  8.000000e+00  5.000000e+00  1.500000e+01  1.200000e+01  1.000000e+00  0.000000e+00
+50%    1.000000e+00  2.200000e+01         2021-05-16 02:30:00     0.000000e+00         1.282000e+01    1.480667e+01         9.053333e+00      7.280000e+01  6.546667e+00   1.565455e+02  2.021000e+03  6.000000e+00  1.600000e+01  1.100000e+01  3.000000e+01  2.600000e+01  2.000000e+00  0.000000e+00
+75%    2.000000e+00  3.300000e+01         2021-11-04 07:30:00     2.523438e+00         1.780000e+01    1.938214e+01         1.208889e+01      9.300000e+01  1.430909e+01   2.203636e+02  2.021000e+03  9.000000e+00  2.300000e+01  1.700000e+01  3.000000e+01  4.000000e+01  3.000000e+00  1.000000e+00
+max    5.000000e+00  4.200000e+01         2022-04-23 23:45:00     9.921880e+01         4.158667e+01    4.540000e+01         2.532000e+01      1.000000e+02  5.640000e+01   3.580667e+02  2.022000e+03  1.200000e+01  3.100000e+01  2.300000e+01  4.500000e+01  5.300000e+01  4.000000e+00  1.000000e+00
+std    1.054196e+00  1.230951e+01                         NaN     8.172866e+00         6.879707e+00    6.479902e+00         4.089718e+00      2.205366e+01  6.508143e+00   8.551312e+01  6.751975e-01  3.561730e+00  8.733253e+00  6.920606e+00  1.676948e+01  1.567338e+01  1.152843e+00  4.499373e-01

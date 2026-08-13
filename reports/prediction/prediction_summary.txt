@@ -1,0 +1,11 @@
+AI-Based Solar Power Generation Prediction
+Module 8 : Prediction
+
+Model : Random Forest
+Number of Trees : 30
+Max Depth : 20
+
+Predicted Solar Generation : 24.555390
+Prediction Time : 0.0557 seconds
+
+Prediction completed successfully.

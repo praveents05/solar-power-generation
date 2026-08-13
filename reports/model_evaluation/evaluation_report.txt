@@ -1,0 +1,38 @@
+
+AI-Based Solar Power Generation Prediction
+Module 7 : Model Evaluation & Visualization
+============================================================
+
+MODEL
+------------------------------------------------------------
+Best Model : Random Forest
+
+TESTING DATA
+------------------------------------------------------------
+Testing Samples : 546390
+Number of Features : 31
+
+EVALUATION METRICS
+------------------------------------------------------------
+MAE  : 0.788903
+MSE  : 8.077824
+RMSE : 2.842151
+R2   : 0.908766
+
+INTERPRETATION
+------------------------------------------------------------
+R2 Score represents the proportion of variation in solar
+generation explained by the model.
+
+MAE represents the average absolute prediction error.
+
+RMSE gives greater weight to larger prediction errors.
+
+RESULT
+------------------------------------------------------------
+The Random Forest model is the selected best model based
+on the Module 6 evaluation results.
+
+============================================================
+Module 7 Evaluation Completed
+============================================================

@@ -1,0 +1,22 @@
+@"
+venv/
+__pycache__/
+*.pyc
+
+data/raw/
+data/processed/
+data/features/
+data/train/
+data/test/
+
+models/*.pkl
+models/random_forest/
+models/extra_trees/
+
+reports/model_evaluation/predictions.csv
+reports/**/*.csv
+
+.ipynb_checkpoints/
+.vscode/
+.idea/
+"@ | Set-Content .gitignore
